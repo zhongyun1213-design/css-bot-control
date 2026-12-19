@@ -1,0 +1,34 @@
+"Phrases"
+{
+    "BotControl_TakenOver"
+    {
+        "#format" "{1:s},{2:d}"
+        "zh" "[BOT接管] 已接管 BOT {1}（血量 {2}）"
+        "en" "[Bot Control] You took over BOT {1} (health {2})"
+    }
+    "BotControl_NotBot"
+    {
+        "zh" "[BOT接管] 你现在观战的不是 BOT，无法接管"
+        "en" "[Bot Control] You are not spectating a BOT"
+    }
+    "BotControl_EnemyBot"
+    {
+        "zh" "[BOT接管] 只能接管自己队的 BOT"
+        "en" "[Bot Control] You can only take over a BOT on your own team"
+    }
+    "BotControl_DeadBot"
+    {
+        "zh" "[BOT接管] 只能接管存活的 BOT"
+        "en" "[Bot Control] You can only take over a living BOT"
+    }
+    "BotControl_Occupied"
+    {
+        "zh" "[BOT接管] 这个 BOT 正在被别人接管"
+        "en" "[Bot Control] This BOT is already being controlled"
+    }
+    "BotControl_Used"
+    {
+        "zh" "[BOT接管] 本回合你已经接管过一次了，下一回合才能再接管"
+        "en" "[Bot Control] You already took over a BOT this round; try again next round"
+    }
+}
