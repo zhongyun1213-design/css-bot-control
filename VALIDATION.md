@@ -1,5 +1,24 @@
 # 实测记录 — css-bot-control 1.0.0 / 1.0.1
 
+## 1.0.2（2026-12-22 凌晨）只剩最后一个 BOT 时接管不再判负
+
+现象：己方只剩一个存活 BOT 时（真人已死、其它队友全灭），按 E 接管该 BOT 后，这一分被判给对面（回合立刻结束判负）。
+
+原因：`TakeOver` 原来是「先 `ForcePlayerSuicide(bot)` 让 BOT 出局 → 再 `CS_RespawnPlayer(human)` 复活真人」。当被接管的 BOT 是队伍最后一个存活成员时，BOT 出局后到真人复活前，队伍存活数变成 0，引擎立刻触发“全歼”回合结束并判对面得分。
+
+修复：把顺序改成 **先 `CS_RespawnPlayer(human)` 复活真人 → 再 `ForcePlayerSuicide(bot)`**，这样 BOT 出局时队伍至少还有刚复活的真人存活，不会触发全歼判定。其它逻辑（出局后写回 BOT 的 K/D、回合结束/开始再校准、ApplySnapshot 等）不变。
+
+实测（本地 de_dust2，1 真人 + 4 BOT，`bot_quota 4` + `fill`：CT = 真人 + 1 BOT `Mark`，T = 2 BOT）：
+
+- 选手：先 `sm_bc_kill` 让真人自杀 → 取消出生菜单 → 观战目标设为 CT BOT `Mark(3)`（唯一存活的 CT）→ 关控制台按**真实 E 键**。
+- 日志：`TAKEOVER human=2WOO9(1) bot=Mark(3) team=3 health=100 armor=0 money=800 weapons=2`，控制台 `Mark suicided.`、`[Bot Control] You took over BOT Mark (health 100)`。
+- 接管后立刻 dump：真人 `2WOO9` team=3 **alive=1 hp=100**，`ammoSize=32 [8]=100`，`weapon_usp(clip=12,ammoType=8)`；BOT `Mark` alive=0。
+- **等待数秒后日志里没有任何 `round_end` / `Completed round` 行**（回合继续、没人得分）；`errors_20261222.log` 只有自动更新器网络错误，与本插件无关。
+- 之后用 `sm_bc_kill` 让控制中的真人阵亡：`RESTORE bot=Mark(3) team=3 frags=0 deaths=0 money=800`，随后 `Completed round 2, winner=2 reason=8` —— 这时回合结束是正常规则（全队已无活人），说明正常结束路径未被破坏。
+- 1.0.1 的备弹修复沿用上一节验证；此前 1.0.0 的所有用例（位置/血量/护甲/武器、钱不变、K/D、每回合一次、开关、回合恢复与 BOT 回合奖励）逻辑未动。
+
+测试构建：`css_bot_control.smx` 1.0.2，原版游戏 `plugins\css_bot_control.smx` 与发布产物哈希一致。
+
 ## 1.0.1（2026-12-21 深夜）备弹清零修复
 
 现象：按 E 接管 BOT 后，手上的主武器（没有主武器时是手枪）只剩下当前弹夹子弹，备弹全部为 0。

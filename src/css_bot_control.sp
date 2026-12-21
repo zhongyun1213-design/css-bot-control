@@ -5,7 +5,7 @@
 #include <sdktools>
 #include <cstrike>
 
-#define PLUGIN_VERSION "1.0.1"
+#define PLUGIN_VERSION "1.0.2"
 #define MAX_SNAPSHOT_WEAPONS 24
 #define WEAPON_CLASS_LEN 48
 
@@ -247,6 +247,13 @@ void TakeOver(int human, int bot)
     g_iControlledBot[human] = bot;
     g_bUsedThisRound[human] = true;
 
+    // Bring the human back on the field FIRST. If the bot is the last living
+    // member of the team, killing it before the human is revived would leave
+    // the team with zero living players and immediately end the round as an
+    // elimination (handing the point to the enemy). With the human already
+    // alive, the team still has one living player when the bot goes out.
+    CS_RespawnPlayer(human);
+
     // Park the bot: it stays on the server (same team, same client) but is out of
     // the round. CS_SwitchTeam rejects the spectator team for bots, so the bot is
     // taken out with a suicide; its scoreboard values are put back right away and
@@ -255,8 +262,7 @@ void TakeOver(int human, int bot)
     SetEntProp(bot, Prop_Data, "m_iFrags", g_iSavedFrags[bot]);
     SetEntProp(bot, Prop_Data, "m_iDeaths", g_iSavedDeaths[bot]);
 
-    // Bring the human back on the field, then give it the bot's state.
-    CS_RespawnPlayer(human);
+    // Give the human the bot's state.
     ApplySnapshot(human);
 
     char botName[MAX_NAME_LENGTH];
