@@ -4,7 +4,7 @@
 
 **死亡观战时，按 E 接管你正在观战的己方存活 BOT，打完当前回合。**
 
-![Version](https://img.shields.io/badge/version-1.0.0-527e61)
+![Version](https://img.shields.io/badge/version-1.0.1-527e61)
 ![Game](https://img.shields.io/badge/game-CS%3ASource-384a5c)
 ![Engine](https://img.shields.io/badge/SourceMod-1.12-4f9d69)
 
@@ -13,6 +13,8 @@
 ---
 
 给 **Counter-Strike: Source** 的 SourceMod 插件。死亡观战自己队的存活 BOT 时按 **E**，你会立刻以 BOT 的位置、朝向、血量、护甲、装备和弹药回到场上；这一回合接下来由你来打，战绩（击杀/死亡）和击杀奖励都算到你头上。BOT 不会被踢走，也不抢它的 K/D 和钱，回合结束后它照常回来当 BOT。
+
+> **1.0.1 修复**：接管后主武器/手枪的**备弹（reserve ammo）不再清零**。原因是 `EquipPlayerWeapon` 会把玩家的 `m_iAmmo` 清零；现在把快照的弹药表放到装备手持武器**之后**再写回。实测（真实 E 键接管）：带 USP 的 BOT → 弹夹 12 / 备弹 100；带 AK-47+USP 的 BOT → AK 30/90、USP 12/100，弹夹与备弹全部保留。详见 [VALIDATION.md](VALIDATION.md)。
 
 ## 怎么玩
 

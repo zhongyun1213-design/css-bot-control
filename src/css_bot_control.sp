@@ -5,7 +5,7 @@
 #include <sdktools>
 #include <cstrike>
 
-#define PLUGIN_VERSION "1.0.0"
+#define PLUGIN_VERSION "1.0.1"
 #define MAX_SNAPSHOT_WEAPONS 24
 #define WEAPON_CLASS_LEN 48
 
@@ -344,15 +344,17 @@ void ApplySnapshot(int human)
         }
     }
 
-    for (int i = 0; i < g_iSnapAmmoSize; i++)
-    {
-        SetEntProp(human, Prop_Send, "m_iAmmo", g_iSnapAmmo[i], 4, i);
-    }
-
     if (activeEnt != -1)
     {
         EquipPlayerWeapon(human, activeEnt);
         SetEntPropEnt(human, Prop_Send, "m_hActiveWeapon", activeEnt);
+    }
+
+    // EquipPlayerWeapon zeroes the player's reserve ammo (m_iAmmo), so write the
+    // snapshot's ammo table AFTER equipping the active weapon.
+    for (int i = 0; i < g_iSnapAmmoSize; i++)
+    {
+        SetEntProp(human, Prop_Send, "m_iAmmo", g_iSnapAmmo[i], 4, i);
     }
 
     SetEntityHealth(human, g_iSnapHealth);

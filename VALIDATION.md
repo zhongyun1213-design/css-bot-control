@@ -1,4 +1,22 @@
-# 实测记录 — css-bot-control 1.0.0
+# 实测记录 — css-bot-control 1.0.0 / 1.0.1
+
+## 1.0.1（2026-12-21 深夜）备弹清零修复
+
+现象：按 E 接管 BOT 后，手上的主武器（没有主武器时是手枪）只剩下当前弹夹子弹，备弹全部为 0。
+
+实测复现（本地 de_dust2，真实 E 键；临时 probe 在测试后已移除）：
+
+- 接管前（BOT `Kevin`，CT）：`ammoSize=32 [8]=100`，`weapon_usp(clip=12,ammoType=8)`（USP 弹夹 12 / 备弹 100）。
+- 接管后（真人 `2WOO9`）：`ammoSize=32`（`[8]` 没有了）、`weapon_usp(clip=12,ammoType=8)`——弹夹在、备弹 0（复现）。
+- 在插件里加临时日志定位：`DBG snapshot bot=4 ammoSize=32 a8=100` → `DBG afterSet human=1 a8=100` → `DBG afterEquip human=1 a8=0`。说明是 `EquipPlayerWeapon(human, activeEnt)` 把玩家的 `m_iAmmo` 清零，而原代码在装备武器之前写回弹药。
+- 修复：把快照 `m_iAmmo` 的写回挪到 `EquipPlayerWeapon` + `m_hActiveWeapon` 之后。
+- 修复后复测：
+  - 带 USP 的 BOT（`Kevin`）→ 真人：`ammoSize=32 [8]=100`，`weapon_usp(clip=12,ammoType=8)`，active=`weapon_usp`。
+  - 给 CT BOT `Wade` 发一把 AK-47（BOT 自身 `[2]=90 [8]=100`，AK clip=30、USP clip=12）→ 真人接管后：`ammoSize=32 [2]=90 [8]=100`，`weapon_knife(clip=255)`、`weapon_usp(clip=12,ammoType=8)`、`weapon_ak47(clip=30,ammoType=2)`，active=`weapon_ak47`。主武器和手枪的备弹都在。
+- 另外用 probe 的 `sm_bc_setammo 8 100` 在接管后单独写入 `m_iAmmo` 能保留（3 秒后 dump 仍是 `[8]=100`），确认 `SetEntProp` 本身可用，问题只在写入时机。
+- 1.0.0 原有各项（E 键触发、复制位置/血量/护甲/武器、钱不变、K/D、每回合一次、开关、回合恢复与 BOT 回合奖励）未动，沿用此前验证结果。
+
+测试构建：`css_bot_control.smx` 1.0.1，SHA-256 `9C364FD67A056EAEFEEF9C9C3F19C29D7E248B201A8E226AB697A15A5F0A845A`，原版游戏 `plugins\css_bot_control.smx` 与发布产物哈希一致。
 
 测试日期：2026-12-19 夜间 ~ 2026-12-20 凌晨（本地时间）。
 
