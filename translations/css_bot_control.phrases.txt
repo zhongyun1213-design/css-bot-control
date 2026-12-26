@@ -26,9 +26,4 @@
         "zh" "[BOT接管] 这个 BOT 正在被别人接管"
         "en" "[Bot Control] This BOT is already being controlled"
     }
-    "BotControl_Used"
-    {
-        "zh" "[BOT接管] 本回合你已经接管过一次了，下一回合才能再接管"
-        "en" "[Bot Control] You already took over a BOT this round; try again next round"
-    }
 }

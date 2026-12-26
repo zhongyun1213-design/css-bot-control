@@ -1,0 +1,112 @@
+L 12/26/2026 - 17:13:00: [mirage_tactics.smx] END event=round_end game_time=94.21
+Nate 已连接。
+Dave 已连接。
+Don 已连接。
+Irving 已连接。
+Dropped Don from server (Kicked from server)
+[vhud-vs] round reset VSCRIPT-20261017-5
+L 12/26/2026 - 17:13:03: [mirage_tactics.smx] ROUND_START game_time=97.21
+Can't use cheat cvar bot_stop in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar bot_dont_shoot in multiplayer, unless the server has sv_cheats set to 1.
+离游戏重新开始还有 1 SECOND（秒）
+[vhud-vs] round reset VSCRIPT-20261017-5
+L 12/26/2026 - 17:13:11: [mirage_tactics.smx] ROUND_START game_time=105.52
+BCRD client=1 name=2WOO9 fake=0 team=3 alive=1 hp=100 frags=0 obs=-1 mode=0 pos=256,2384,-126
+BCRD client=2 name=Nate fake=1 team=2 alive=1 hp=100 frags=0 obs=-1 mode=0 pos=-926,-776,129
+BCRD client=3 name=Dave fake=1 team=2 alive=1 hp=100 frags=0 obs=-1 mode=0 pos=-927,-871,130
+BCRD client=5 name=Irving fake=1 team=3 alive=1 hp=100 frags=0 obs=1 mode=0 pos=351,2383,-126
+BCRD end
+Irving killed Nate with usp.
+L 12/26/2026 - 17:13:25: [css_halftime.smx] Completed round 1, winner=3 reason=7
+L 12/26/2026 - 17:13:25: [css_halftime.smx] WINS T=0 CT=1 engineT=0 engineCT=1 halfRounds=12
+L 12/26/2026 - 17:13:25: [mirage_tactics.smx] END event=round_end game_time=119.39
+Irving killed Dave with usp.
+BCRD client=1 name=2WOO9 fake=0 team=3 alive=1 hp=100 frags=0 obs=-1 mode=0 pos=256,2384,-126
+BCRD client=2 name=Nate fake=1 team=2 alive=0 hp=1 frags=0 obs=-1 mode=1 pos=-347,647,71
+BCRD client=3 name=Dave fake=1 team=2 alive=0 hp=1 frags=0 obs=-1 mode=1 pos=-415,610,68
+BCRD client=5 name=Irving fake=1 team=3 alive=1 hp=28 frags=2 obs=1 mode=0 pos=-399,1365,-123
+BCRD end
+[vhud-vs] round reset VSCRIPT-20261017-5
+L 12/26/2026 - 17:13:31: [mirage_tactics.smx] ROUND_START game_time=125.69
+Achievements disabled: cheats turned on in this app session.
+离游戏重新开始还有 1 SECOND（秒）
+[vhud-vs] round reset VSCRIPT-20261017-5
+L 12/26/2026 - 17:13:41: [mirage_tactics.smx] ROUND_START game_time=135.67
+BCRD client=1 name=2WOO9 fake=0 team=3 alive=1 hp=100 frags=0 obs=-1 mode=0 pos=352,2304,-127
+BCRD client=2 name=Nate fake=1 team=2 alive=1 hp=100 frags=0 obs=-1 mode=0 pos=-648,-920,143
+BCRD client=3 name=Dave fake=1 team=2 alive=1 hp=100 frags=0 obs=-1 mode=0 pos=-648,-824,136
+BCRD client=5 name=Irving fake=1 team=3 alive=1 hp=100 frags=0 obs=1 mode=0 pos=256,2304,-126
+BCRD end
+Gary 已连接。
+Matt 已连接。
+BCRD client=1 name=2WOO9 fake=0 team=3 alive=1 hp=100 frags=0 obs=-1 mode=0 pos=352,2304,-127
+BCRD client=2 name=Nate fake=1 team=2 alive=1 hp=100 frags=0 obs=-1 mode=0 pos=-648,-920,143
+BCRD client=3 name=Dave fake=1 team=2 alive=1 hp=100 frags=0 obs=-1 mode=0 pos=-648,-824,136
+BCRD client=4 name=Gary fake=1 team=3 alive=1 hp=100 frags=0 obs=5 mode=0 pos=160,2144,-126
+BCRD client=5 name=Irving fake=1 team=3 alive=1 hp=100 frags=0 obs=1 mode=0 pos=256,2304,-126
+BCRD client=6 name=Matt fake=1 team=3 alive=1 hp=100 frags=0 obs=1 mode=0 pos=352,2144,-126
+BCRD end
+BCRD killed 1
+2WOO9 suicided.
+Achievements disabled: cheats turned on in this app session.
+BCRD obs human=1 bot=4
+L 12/26/2026 - 17:14:13: [css_bot_control.smx] TAKEOVER human=2WOO9(1) bot=Gary(4) team=3 health=100 armor=0 money=800 weapons=2
+Gary suicided.
+[Bot Control] You took over BOT Gary (health 100)
+Unknown command: �
+Unknown command: asm_bcr_dump
+Unknown command: V
+BCRD client=1 name=2WOO9 fake=0 team=3 alive=1 hp=100 frags=-1 obs=4 mode=0 pos=160,2144,-126
+BCRD client=2 name=Nate fake=1 team=2 alive=1 hp=100 frags=0 obs=-1 mode=0 pos=-648,-920,143
+BCRD client=3 name=Dave fake=1 team=2 alive=1 hp=100 frags=0 obs=-1 mode=0 pos=-648,-824,136
+BCRD client=4 name=Gary fake=1 team=3 alive=0 hp=1 frags=0 obs=5 mode=4 pos=256,2304,-126
+BCRD client=5 name=Irving fake=1 team=3 alive=1 hp=100 frags=0 obs=1 mode=0 pos=256,2304,-126
+BCRD client=6 name=Matt fake=1 team=3 alive=1 hp=100 frags=0 obs=1 mode=0 pos=352,2144,-126
+BCRD end
+BCRD killed 1
+2WOO9 suicided.
+Achievements disabled: cheats turned on in this app session.
+BCRD obs human=1 bot=5
+L 12/26/2026 - 17:15:07: [css_bot_control.smx] RESTORE bot=Gary(4) team=3 frags=0 deaths=0 money=800
+L 12/26/2026 - 17:15:07: [css_bot_control.smx] TAKEOVER human=2WOO9(1) bot=Irving(5) team=3 health=100 armor=0 money=800 weapons=2
+Irving suicided.
+[Bot Control] You took over BOT Irving (health 100)
+BCRD client=1 name=2WOO9 fake=0 team=3 alive=1 hp=100 frags=-2 obs=5 mode=0 pos=256,2304,-126
+BCRD client=2 name=Nate fake=1 team=2 alive=1 hp=100 frags=0 obs=-1 mode=0 pos=-648,-920,143
+BCRD client=3 name=Dave fake=1 team=2 alive=1 hp=100 frags=0 obs=-1 mode=0 pos=-648,-824,136
+BCRD client=4 name=Gary fake=1 team=3 alive=0 hp=1 frags=0 obs=6 mode=4 pos=352,2144,-126
+BCRD client=5 name=Irving fake=1 team=3 alive=0 hp=1 frags=0 obs=6 mode=4 pos=352,2144,-126
+BCRD client=6 name=Matt fake=1 team=3 alive=1 hp=100 frags=0 obs=1 mode=0 pos=352,2144,-126
+BCRD end
+BCRD killed 1
+2WOO9 suicided.
+Achievements disabled: cheats turned on in this app session.
+BCRD obs human=1 bot=6
+L 12/26/2026 - 17:15:32: [css_bot_control.smx] RESTORE bot=Irving(5) team=3 frags=0 deaths=0 money=800
+L 12/26/2026 - 17:15:32: [css_bot_control.smx] TAKEOVER human=2WOO9(1) bot=Matt(6) team=3 health=100 armor=0 money=800 weapons=2
+Matt suicided.
+[Bot Control] You took over BOT Matt (health 100)
+BCRD client=1 name=2WOO9 fake=0 team=3 alive=1 hp=100 frags=-3 obs=6 mode=0 pos=352,2144,-126
+BCRD client=2 name=Nate fake=1 team=2 alive=1 hp=100 frags=0 obs=-1 mode=0 pos=-648,-920,143
+BCRD client=3 name=Dave fake=1 team=2 alive=1 hp=100 frags=0 obs=-1 mode=0 pos=-648,-824,136
+BCRD client=4 name=Gary fake=1 team=3 alive=0 hp=1 frags=0 obs=1 mode=4 pos=352,2144,-126
+BCRD client=5 name=Irving fake=1 team=3 alive=0 hp=1 frags=0 obs=1 mode=4 pos=352,2144,-126
+BCRD client=6 name=Matt fake=1 team=3 alive=0 hp=1 frags=0 obs=1 mode=4 pos=352,2144,-126
+BCRD end
+L 12/26/2026 - 17:15:52: [css_bot_control.smx] RESTORE bot=Matt(6) team=3 frags=0 deaths=0 money=800
+L 12/26/2026 - 17:15:52: [css_halftime.smx] Completed round 1, winner=2 reason=8
+L 12/26/2026 - 17:15:52: [css_halftime.smx] WINS T=1 CT=0 engineT=1 engineCT=0 halfRounds=12
+L 12/26/2026 - 17:15:52: [mirage_tactics.smx] END event=round_end game_time=266.38
+BCRD killed 1
+2WOO9 suicided.
+Achievements disabled: cheats turned on in this app session.
+[vhud-vs] round reset VSCRIPT-20261017-5
+L 12/26/2026 - 17:15:57: [mirage_tactics.smx] ROUND_START game_time=271.39
+Achievements disabled: cheats turned on in this app session.
+BCRD client=1 name=2WOO9 fake=0 team=3 alive=1 hp=100 frags=-4 obs=-1 mode=0 pos=352,2224,-127
+BCRD client=2 name=Nate fake=1 team=2 alive=1 hp=100 frags=0 obs=-1 mode=0 pos=-552,-920,149
+BCRD client=3 name=Dave fake=1 team=2 alive=1 hp=100 frags=0 obs=-1 mode=0 pos=-552,-824,132
+BCRD client=4 name=Gary fake=1 team=3 alive=1 hp=100 frags=0 obs=-1 mode=0 pos=448,2224,-126
+BCRD client=5 name=Irving fake=1 team=3 alive=1 hp=100 frags=0 obs=-1 mode=0 pos=448,2464,-114
+BCRD client=6 name=Matt fake=1 team=3 alive=1 hp=100 frags=0 obs=-1 mode=0 pos=352,2464,-116
+BCRD end

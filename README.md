@@ -4,7 +4,7 @@
 
 **死亡观战时，按 E 接管你正在观战的己方存活 BOT，打完当前回合。**
 
-![Version](https://img.shields.io/badge/version-1.0.2-527e61)
+![Version](https://img.shields.io/badge/version-1.0.3-527e61)
 ![Game](https://img.shields.io/badge/game-CS%3ASource-384a5c)
 ![Engine](https://img.shields.io/badge/SourceMod-1.12-4f9d69)
 
@@ -18,19 +18,21 @@
 
 > **1.0.2 修复**：队里只剩一个存活 BOT 时按 E 接管，**不会再在接管瞬间把这一分判给对面**。原因是原来先把被接管的 BOT 自杀出局、再复活真人；当它是全队最后一个活人时，这一瞬间队伍 0 存活，引擎立刻判“全歼”输掉回合。现在改为**先复活真人、再让 BOT 出局**。实测：CT 只剩 BOT `Mark` 一人存活（真人已死）时按 E 接管 → 回合继续、没有 `round_end`/没人得分；之后真人正常阵亡时才按正常规则结束回合。详见 [VALIDATION.md](VALIDATION.md)。
 
+> **1.0.3 改动**：**去掉了「每回合只能接管一次」的限制**。只要己方还有存活的 BOT、你又处于死亡观战状态，就可以再次按 E 接管（仍受 `sm_botcontrol_cooldown` 默认 5 秒冷却约束）。同一回合内实测连续接管 Gary → Irving → Matt 三个 BOT 都成功；再次接管时会先把上一个被接管的 BOT 归还成普通 BOT（它本回合仍是阵亡状态），回合结束 / 下一回合照常恢复。详见 [VALIDATION.md](VALIDATION.md)。
+
 ## 怎么玩
 
 1. 你死了，正在观战（死亡视角）某个**自己队的存活 BOT**。
 2. 按 **E**（`IN_USE`，就是游戏里开门/拆弹那个键）。
 3. 你以这个 BOT 的状态复活并接管战局；聊天区会提示 `[BOT接管] 已接管 BOT xxx（血量 100）`。
-4. 这一回合里**每名玩家只能接管一次**（和 CS:GO 的规则一样）。接管后就算你控制的角色死了，本回合也不能再接管；下一回合自动重置。
+4. **同一回合可以反复接管**：你控制的角色阵亡后，只要己方还有存活的 BOT，观战它再按 E 就能再次接管；上一个被接管的 BOT 会被归还（它本回合仍是阵亡状态）。仍受 5 秒冷却限制（`sm_botcontrol_cooldown`）。
 5. 没有"主动退出接管"的按键。被控角色死了就正常回观战、等下一回合。
 
 ## 规则一览
 
 - **只对你正在观战的那个 BOT 生效**：判定目标是游戏的观战目标 `m_hObserverTarget`，不是最近距离/准星。
 - **只认可自己队、存活、假的客户端（BOT）**；目标不是 BOT、是敌方 BOT、已阵亡、或正被接管，都会在聊天区提示原因，不做任何动作。
-- **每回合每人一次**；已经接管过再按 E 会提示原因。
+- **同回合可反复接管**：阵亡观战时只要己方还有存活 BOT 就能再按 E；不再有「本回合已用过」的拒绝。两次触发之间仍有冷却（默认 5 秒）。
 - **冷却**：`sm_botcontrol_cooldown`（默认 5 秒）防止连按。
 - **接管时复制**：位置、朝向、速度、血量、护甲、头盔、拆弹器、全部武器、弹匣与备弹、当前手持武器。
 - **玩家自己的钱不动**（不会因为接管而扣/加钱）。
@@ -75,7 +77,7 @@
 
 在 CS:S 本地 listen 服务器（`de_dust2`，1 名真人 + 6 个 BOT）上用真实 E 键（模拟键盘输入，经过 `OnPlayerRunCmd` 的 `IN_USE` 上升沿）跑通了：
 
-接管触发、只认观战目标、位置/血量/护甲/头盔/拆弹器/武器复制、玩家金钱不变、击杀归玩家并拿到击杀奖励、每回合一次、`sm_botcontrol_enabled` 开关、回合结束 BOT 恢复原队原 K/D 并照常拿到回合奖励（实测 4050 → 7300，胜场 +3250；7300 → 8800，败场 +1500）、下回合 BOT 正常重生、以及**重启游戏后用最终构建重测通过**。
+接管触发、只认观战目标、位置/血量/护甲/头盔/拆弹器/武器复制、玩家金钱不变、击杀归玩家并拿到击杀奖励、**同回合反复接管（1.0.3：Gary → Irving → Matt 三次）**、`sm_botcontrol_enabled` 开关、回合结束 BOT 恢复原队原 K/D 并照常拿到回合奖励（实测 4050 → 7300，胜场 +3250；7300 → 8800，败场 +1500）、下回合 BOT 正常重生、以及**重启游戏后用最终构建重测通过**。
 
 完整记录见 [VALIDATION.md](VALIDATION.md)。
 
@@ -95,7 +97,7 @@ While dead and spectating a **living BOT on your own team**, press **E** (`IN_US
 - You respawn with the BOT's position, view angles, health, armor (helmet/defuser), weapons and ammo. Your money is untouched.
 - Kills and deaths you get while controlling count for **you** (and you get the kill rewards). The BOT's own K/D is preserved and not transferred.
 - The BOT keeps its money and still receives its normal round reward.
-- **Once per player per round** (CS:GO-style). No manual "exit control"; dying just puts you back into spectator for the rest of the round.
+- **Repeatable in the same round** (1.0.3): once your controlled character dies, you can spectate another living friendly BOT and press **E** again. The previously controlled BOT is handed back first (it is already dead for this round). The 5-second cooldown still applies.
 - The BOT is **not kicked**: it stays on the server and on its team, is taken out of the current round temporarily (its K/D is written back immediately), and returns as a normal BOT next round.
 - Only the BOT you are actually spectating (`m_hObserverTarget`) counts — not the nearest one or the crosshair target.
 - ConVars: `sm_botcontrol_enabled` (default `1`), `sm_botcontrol_cooldown` (default `5.0`). No permissions or menus needed.

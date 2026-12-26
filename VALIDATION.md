@@ -1,4 +1,30 @@
-# 实测记录 — css-bot-control 1.0.0 / 1.0.1
+# 实测记录 — css-bot-control 1.0.0 / 1.0.1 / 1.0.2 / 1.0.3
+
+## 1.0.3（2026-12-26 17:13–17:16）去除「每回合只能接管一次」
+
+改动：删掉 `g_bUsedThisRound` 检查和 `BotControl_Used` 拒绝；`TakeOver` 开头若该玩家还挂着一个之前被接管（parked）的 BOT，先 `RestoreBot(previous)` 把它归还成普通 BOT（它本回合已阵亡）；再照 1.0.2 的顺序（保存新 BOT 数据 → 快照 → 先 `CS_RespawnPlayer(human)` 再 `ForcePlayerSuicide(new bot)` → ApplySnapshot）。冷却 `sm_botcontrol_cooldown`（默认 5s）保留。
+
+构建：`css_bot_control.smx` v1.0.3，SHA-256 `277650CAA5762C80330322E0C6A7A0F7B4E3D6CD7374E2B0EF8801CBE2EEC34A`（9,335 B；`spcomp64.exe` 0 error）。已同步到游戏 `plugins/`，翻译 `css_bot_control.phrases.txt` 去掉了 `BotControl_Used`。测试用临时 probe（`sm_bcr_dump` / `sm_bcr_kill` / `sm_bcr_obs`，源码 `build/css_bot_control_repeat/bc_repeat_probe.sp`）测完已从游戏 `plugins/` 移除，未随仓库发布。
+
+环境：CS:S（Source 引擎 build 13485315 显示在加载界面；64 位）+ SourceMod 1.12.0.7255，本地 listen，de_dust2，真人在 CT（2WOO9，#1）；`sv_cheats 1; bot_stop 1; bot_dont_shoot 1; mp_freezetime 1; mp_roundtime 5; mp_autoteambalance 0; mp_limitteams 0; mp_restartgame 1`。初始 T= Nate(2)、Dave(3)；CT BOT = Gary(4)、Irving(5)、Matt(6)（`bot_add_ct` 两次加出来后）。触发方式仍是**真实 E 键**（关掉控制台后用 keybd_event VK 0x45 按下抬起，走 `OnPlayerRunCmd` 的 `IN_USE` 上升沿）；观战目标用 probe 设 `m_iObserverMode=4`、`m_hObserverTarget`。
+
+实测（同一回合 17:13:41 ROUND_START → 17:15:52 round_end，期间无 `round_end`）：
+
+1. **17:14:13 第一次接管**（先 `sm_bcr_kill 1` 杀真人、`sm_bcr_obs 1 4` 观战 Gary）：
+   - 日志 `TAKEOVER human=2WOO9(1) bot=Gary(4) team=3 health=100 armor=0 money=800 weapons=2`；控制台 `Gary suicided.`、`[Bot Control] You took over BOT Gary (health 100)`。
+   - dump：`client=1 name=2WOO9 fake=0 team=3 alive=1 hp=100 frags=-1 obs=4 mode=0 pos=160,2144,-126`（= Gary 原位置）；`client=4 name=Gary fake=1 team=3 alive=0 hp=1`。
+2. **17:15:07 第二次接管（同一回合，不同 BOT）**：再次 `sm_bcr_kill 1` → `sm_bcr_obs 1 5`（观战 Irving）→ 真实 E：
+   - 日志 `RESTORE bot=Gary(4) team=3 frags=0 deaths=0 money=800`，随后 `TAKEOVER human=2WOO9(1) bot=Irving(5) team=3 health=100 armor=0 money=800 weapons=2`；`Irving suicided.`、`[Bot Control] You took over BOT Irving (health 100)`。
+   - dump：`client=1 ... alive=1 hp=100 obs=5 ... pos=256,2304,-126`（= Irving 原位置）；`client=5 name=Irving alive=0 hp=1`；`client=4 name=Gary ... alive=0 hp=1`。**没有 `DENY ... BotControl_Used`。**
+3. **17:15:32 第三次接管（同一回合）**：`sm_bcr_kill 1` → `sm_bcr_obs 1 6`（观战 Matt）→ 真实 E：
+   - 日志 `RESTORE bot=Irving(5) ...` + `TAKEOVER human=2WOO9(1) bot=Matt(6) team=3 ...`；`Matt suicided.`、`[Bot Control] You took over BOT Matt (health 100)`。
+   - dump：`client=1 ... alive=1 hp=100 obs=6 ... pos=352,2144,-126`（= Matt 原位置）；Matt(6)、Gary(4)、Irving(5) 均 alive=0。
+4. **回合结束恢复 + 下一回合正常**：17:15:52（在第三次接管后用 `sm_bcr_kill 1` 杀真人，CT 无活人）`RESTORE bot=Matt(6) team=3 frags=0 deaths=0 money=800`，`Completed round 1, winner=2 reason=8`（正常全歼判负，符合 1.0.2 之后的行为）。17:15:57 `ROUND_START`，随后 dump：`client=4 Gary alive=1 hp=100 team=3`、`client=5 Irving alive=1 hp=100 team=3`、`client=6 Matt alive=1 hp=100 team=3`——先前被归还的两个 BOT 与最后被接管的 Matt 都正常重生为普通 BOT；真人 `alive=1 hp=100`。
+
+证据文件：`build/css_bot_control_repeat/console_log.txt`（`con_logfile` 全部控制台输出：含 dump 与 TAKEOVER 消息）、`build/css_bot_control_repeat/sm_L20261226.log`（SourceMod 日志 `TAKEOVER`/`RESTORE` 行）、`build/css_bot_control_repeat/shot_08_roundstart_dump.png`（开局三 CT BOT dump）、`shot_09_after_first_takeover.png`（第一次接管后的控制台）。`evidence/14-repeat-takeover-log.txt`、`evidence/15-sm-log-20261226.txt`、`evidence/16-setup-3ct-dump.png` 为拷入发布目录的副本。
+
+未覆盖：多真人同时操作、iPhone/其它服务器类型（仅 listen）。
+
 
 ## 1.0.2（2026-12-22 凌晨）只剩最后一个 BOT 时接管不再判负
 

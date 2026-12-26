@@ -5,7 +5,7 @@
 #include <sdktools>
 #include <cstrike>
 
-#define PLUGIN_VERSION "1.0.2"
+#define PLUGIN_VERSION "1.0.3"
 #define MAX_SNAPSHOT_WEAPONS 24
 #define WEAPON_CLASS_LEN 48
 
@@ -13,7 +13,7 @@ public Plugin myinfo =
 {
     name = "CSS Bot Control",
     author = "zhongyun1213-design",
-    description = "Spectate a teammate BOT and press E to take control of it for the current round",
+    description = "Spectate a teammate BOT and press E to take control of it (repeatable while a friendly BOT is alive)",
     version = PLUGIN_VERSION,
     url = "https://github.com/zhongyun1213-design/css-bot-control"
 };
@@ -24,7 +24,6 @@ ConVar g_cvCooldown;
 bool g_bRoundOver;
 
 // Per human player state.
-bool g_bUsedThisRound[MAXPLAYERS + 1];
 bool g_bUseHeld[MAXPLAYERS + 1];
 float g_fNextUse[MAXPLAYERS + 1];
 int g_iControlledBot[MAXPLAYERS + 1];   // human -> bot client index
@@ -81,7 +80,6 @@ public void OnMapStart()
 
 public void OnClientPutInServer(int client)
 {
-    g_bUsedThisRound[client] = false;
     g_bUseHeld[client] = false;
     g_fNextUse[client] = 0.0;
     g_iControlledBot[client] = 0;
@@ -108,7 +106,6 @@ public void OnClientDisconnect(int client)
         g_iController[client] = 0;
         g_bParked[client] = false;
     }
-    g_bUsedThisRound[client] = false;
     g_bUseHeld[client] = false;
     g_fNextUse[client] = 0.0;
 }
@@ -117,7 +114,6 @@ void ResetAll()
 {
     for (int i = 0; i <= MAXPLAYERS; i++)
     {
-        g_bUsedThisRound[i] = false;
         g_bUseHeld[i] = false;
         g_fNextUse[i] = 0.0;
         g_iControlledBot[i] = 0;
@@ -135,7 +131,6 @@ public void Event_RoundStart(Event event, const char[] name, bool dontBroadcast)
     g_bRoundOver = false;
     for (int i = 1; i <= MaxClients; i++)
     {
-        g_bUsedThisRound[i] = false;
         g_bUseHeld[i] = false;
         g_fNextUse[i] = 0.0;
         if (g_bParked[i])
@@ -181,12 +176,6 @@ public Action OnPlayerRunCmd(int client, int &buttons, int &impulse, float vel[3
 
 void TryTakeover(int human)
 {
-    if (g_bUsedThisRound[human])
-    {
-        Reply(human, "BotControl_Used");
-        return;
-    }
-
     float now = GetGameTime();
     if (now < g_fNextUse[human])
     {
@@ -233,6 +222,15 @@ void Reply(int client, const char[] phrase)
 
 void TakeOver(int human, int bot)
 {
+    // 1.0.3: no once-per-round limit. If this player still has a previously
+    // controlled (parked) bot, hand it back first so it can resume as a normal
+    // bot (it is dead for this round; it will respawn normally next round).
+    int previous = g_iControlledBot[human];
+    if (previous > 0 && previous <= MaxClients && previous != bot && g_bParked[previous])
+    {
+        RestoreBot(previous);
+    }
+
     // Persistent bot data, restored when the bot comes back.
     g_iSavedTeam[bot] = GetClientTeam(bot);
     g_iSavedFrags[bot] = GetClientFrags(bot);
@@ -245,8 +243,6 @@ void TakeOver(int human, int bot)
     g_bParked[bot] = true;
     g_iController[bot] = human;
     g_iControlledBot[human] = bot;
-    g_bUsedThisRound[human] = true;
-
     // Bring the human back on the field FIRST. If the bot is the last living
     // member of the team, killing it before the human is revived would leave
     // the team with zero living players and immediately end the round as an

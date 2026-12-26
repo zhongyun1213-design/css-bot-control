@@ -1,0 +1,345 @@
+L 12/26/2026 - 00:00:14: SourceMod log file session started (file "d:\steam\steamapps\common\counter-strike source\cstrike\addons\sourcemod\logs\L20261226.log") (Version "1.12.0.7255")
+L 12/26/2026 - 00:00:14: [css_kill_feedback.smx] HS_AUDIO tick=59962 shooter=14 bot=20 weapon=ak47 source=hurt result=sent sample=hs11_shooter/headshot1.wav
+L 12/26/2026 - 00:00:14: [css_kill_feedback.smx] HS_AUDIO tick=59962 shooter=14 bot=20 weapon=ak47 source=death result=duplicate_skipped sample=-
+L 12/26/2026 - 00:00:19: [css_kill_feedback.smx] HS_AUDIO tick=60283 shooter=14 bot=15 weapon=ak47 source=hurt result=sent sample=hs11_shooter/bhit_helmet-1.wav
+L 12/26/2026 - 00:00:19: [css_kill_feedback.smx] HS_AUDIO tick=60283 shooter=14 bot=15 weapon=ak47 source=death result=duplicate_skipped sample=-
+L 12/26/2026 - 00:00:20: [css_halftime.smx] Completed round 11, winner=3 reason=7
+L 12/26/2026 - 00:00:20: [css_halftime.smx] WINS T=3 CT=8 engineT=3 engineCT=8 halfRounds=12
+L 12/26/2026 - 00:00:20: [mirage_tactics.smx] END event=round_end game_time=905.60
+L 12/26/2026 - 00:00:25: [mirage_tactics.smx] ROUND_START game_time=910.61
+L 12/26/2026 - 00:00:54: [css_kill_feedback.smx] HS_AUDIO tick=62640 shooter=14 bot=19 weapon=ak47 source=hurt result=sent sample=hs11_shooter/headshot1.wav
+L 12/26/2026 - 00:00:54: [css_kill_feedback.smx] HS_AUDIO tick=62640 shooter=14 bot=19 weapon=ak47 source=death result=duplicate_skipped sample=-
+L 12/26/2026 - 00:00:57: [css_kill_feedback.smx] HS_AUDIO tick=62803 shooter=14 bot=20 weapon=ak47 source=hurt result=sent sample=hs11_shooter/headshot1.wav
+L 12/26/2026 - 00:00:57: [css_kill_feedback.smx] HS_AUDIO tick=62803 shooter=14 bot=20 weapon=ak47 source=death result=duplicate_skipped sample=-
+L 12/26/2026 - 00:01:30: [css_kill_feedback.smx] HS_AUDIO tick=65002 shooter=14 bot=15 weapon=ak47 source=hurt result=sent sample=hs11_shooter/bhit_helmet-1.wav
+L 12/26/2026 - 00:01:30: [css_kill_feedback.smx] HS_AUDIO tick=65002 shooter=14 bot=15 weapon=ak47 source=death result=duplicate_skipped sample=-
+L 12/26/2026 - 00:01:50: [css_halftime.smx] Completed round 12, winner=3 reason=7
+L 12/26/2026 - 00:01:50: [css_halftime.smx] WINS T=3 CT=9 engineT=3 engineCT=9 halfRounds=12
+L 12/26/2026 - 00:01:50: [mirage_tactics.smx] END event=round_end game_time=995.89
+L 12/26/2026 - 00:01:51: [css_halftime.smx] HALFTIME snapshot T=3 CT=9 rounds=12
+L 12/26/2026 - 00:01:52: [css_halftime.smx] RESTORE_ENGINE T=9 CT=3
+L 12/26/2026 - 00:01:53: [css_halftime.smx] RESTORE T=9 CT=3
+L 12/26/2026 - 00:01:53: [mirage_tactics.smx] ROUND_START game_time=997.96
+L 12/26/2026 - 00:01:53: [css_halftime.smx] RESTORE_ENGINE T=9 CT=3
+L 12/26/2026 - 00:01:53: [css_halftime.smx] RESTORE T=9 CT=3
+L 12/26/2026 - 00:02:04: [css_halftime.smx] RESTORE_ENGINE T=9 CT=3
+L 12/26/2026 - 00:02:04: [css_halftime.smx] RESTORE T=9 CT=3
+L 12/26/2026 - 00:02:08: [local_bot_head.smx] AIM press client=2WOO9(1)
+L 12/26/2026 - 00:02:23: [css_kill_feedback.smx] HS_AUDIO tick=68564 shooter=14 bot=16 weapon=ak47 source=hurt result=sent sample=hs11_shooter/bhit_helmet-1.wav
+L 12/26/2026 - 00:02:23: [css_kill_feedback.smx] HS_AUDIO tick=68564 shooter=14 bot=16 weapon=ak47 source=death result=duplicate_skipped sample=-
+L 12/26/2026 - 00:02:28: [css_kill_feedback.smx] HS_AUDIO tick=68916 shooter=14 bot=20 weapon=ak47 source=hurt result=sent sample=hs11_shooter/bhit_helmet-1.wav
+L 12/26/2026 - 00:02:28: [css_kill_feedback.smx] HS_AUDIO tick=68916 shooter=14 bot=20 weapon=ak47 source=death result=duplicate_skipped sample=-
+L 12/26/2026 - 00:02:49: [css_kill_feedback.smx] HS_AUDIO tick=70328 shooter=14 bot=22 weapon=ak47 source=hurt result=sent sample=hs11_shooter/bhit_helmet-1.wav
+L 12/26/2026 - 00:02:49: [css_kill_feedback.smx] HS_AUDIO tick=70328 shooter=14 bot=22 weapon=ak47 source=death result=duplicate_skipped sample=-
+L 12/26/2026 - 00:02:50: [css_halftime.smx] Completed round 13, winner=2 reason=8
+L 12/26/2026 - 00:02:50: [css_halftime.smx] WINS T=10 CT=3 engineT=10 engineCT=3 halfRounds=12
+L 12/26/2026 - 00:02:50: [mirage_tactics.smx] END event=round_end game_time=1055.77
+L 12/26/2026 - 00:02:55: [mirage_tactics.smx] ROUND_START game_time=1060.78
+L 12/26/2026 - 00:03:21: [css_bot_control.smx] TAKEOVER human=2WOO9(1) bot=Zach(10) team=2 health=100 armor=100 money=15350 weapons=3
+L 12/26/2026 - 00:03:47: [mirage_tactics.smx] END event=bomb_planted game_time=1113.03
+L 12/26/2026 - 00:03:49: [css_kill_feedback.smx] HS_AUDIO tick=74279 shooter=14 bot=19 weapon=ak47 source=hurt result=sent sample=hs11_shooter/bhit_helmet-1.wav
+L 12/26/2026 - 00:03:49: [css_kill_feedback.smx] HS_AUDIO tick=74279 shooter=14 bot=19 weapon=ak47 source=death result=duplicate_skipped sample=-
+L 12/26/2026 - 00:04:05: [css_bot_control.smx] RESTORE bot=Zach(10) team=2 frags=6 deaths=3 money=15350
+L 12/26/2026 - 00:04:05: [css_halftime.smx] Completed round 14, winner=3 reason=6
+L 12/26/2026 - 00:04:05: [css_halftime.smx] WINS T=10 CT=4 engineT=10 engineCT=4 halfRounds=12
+L 12/26/2026 - 00:04:05: [mirage_tactics.smx] END event=round_end game_time=1130.65
+L 12/26/2026 - 00:04:10: [mirage_tactics.smx] ROUND_START game_time=1135.66
+L 12/26/2026 - 00:05:26: [css_bot_control.smx] TAKEOVER human=2WOO9(1) bot=Zach(10) team=2 health=100 armor=100 money=12500 weapons=3
+L 12/26/2026 - 00:05:29: [css_kill_feedback.smx] HS_AUDIO tick=80936 shooter=14 bot=22 weapon=ak47 source=hurt result=sent sample=hs11_shooter/bhit_helmet-1.wav
+L 12/26/2026 - 00:05:29: [css_kill_feedback.smx] HS_AUDIO tick=80936 shooter=14 bot=22 weapon=ak47 source=death result=duplicate_skipped sample=-
+L 12/26/2026 - 00:05:42: [css_bot_control.smx] RESTORE bot=Zach(10) team=2 frags=6 deaths=3 money=12500
+L 12/26/2026 - 00:05:42: [css_halftime.smx] Completed round 15, winner=3 reason=7
+L 12/26/2026 - 00:05:42: [css_halftime.smx] WINS T=10 CT=5 engineT=10 engineCT=5 halfRounds=12
+L 12/26/2026 - 00:05:42: [mirage_tactics.smx] END event=round_end game_time=1227.11
+L 12/26/2026 - 00:05:47: [mirage_tactics.smx] ROUND_START game_time=1232.13
+L 12/26/2026 - 00:06:11: [css_kill_feedback.smx] HS_AUDIO tick=83794 shooter=14 bot=22 weapon=ak47 source=hurt result=sent sample=hs11_shooter/bhit_helmet-1.wav
+L 12/26/2026 - 00:06:12: [css_kill_feedback.smx] HS_AUDIO tick=83807 shooter=14 bot=22 weapon=ak47 source=hurt result=sent sample=hs11_shooter/bhit_helmet-1.wav
+L 12/26/2026 - 00:06:12: [css_kill_feedback.smx] HS_AUDIO tick=83807 shooter=14 bot=22 weapon=ak47 source=death result=duplicate_skipped sample=-
+L 12/26/2026 - 00:06:32: [mirage_tactics.smx] END event=bomb_planted game_time=1277.36
+L 12/26/2026 - 00:06:35: [css_kill_feedback.smx] HS_AUDIO tick=85336 shooter=14 bot=20 weapon=ak47 source=hurt result=sent sample=hs11_shooter/bhit_helmet-1.wav
+L 12/26/2026 - 00:06:35: [css_kill_feedback.smx] HS_AUDIO tick=85336 shooter=14 bot=20 weapon=ak47 source=death result=duplicate_skipped sample=-
+L 12/26/2026 - 00:06:44: [css_kill_feedback.smx] HS_AUDIO tick=85951 shooter=14 bot=19 weapon=ak47 source=hurt result=sent sample=hs11_shooter/bhit_helmet-1.wav
+L 12/26/2026 - 00:06:44: [css_kill_feedback.smx] HS_AUDIO tick=85951 shooter=14 bot=19 weapon=ak47 source=death result=duplicate_skipped sample=-
+L 12/26/2026 - 00:06:45: [css_halftime.smx] Completed round 16, winner=2 reason=8
+L 12/26/2026 - 00:06:45: [css_halftime.smx] WINS T=11 CT=5 engineT=11 engineCT=5 halfRounds=12
+L 12/26/2026 - 00:06:45: [mirage_tactics.smx] END event=round_end game_time=1290.46
+L 12/26/2026 - 00:06:50: [mirage_tactics.smx] ROUND_START game_time=1295.47
+L 12/26/2026 - 00:07:18: [css_kill_feedback.smx] HS_AUDIO tick=88244 shooter=14 bot=22 weapon=ak47 source=hurt result=sent sample=hs11_shooter/bhit_helmet-1.wav
+L 12/26/2026 - 00:07:18: [css_kill_feedback.smx] HS_AUDIO tick=88244 shooter=14 bot=22 weapon=ak47 source=death result=duplicate_skipped sample=-
+L 12/26/2026 - 00:07:22: [css_kill_feedback.smx] HS_AUDIO tick=88509 shooter=14 bot=15 weapon=ak47 source=hurt result=sent sample=hs11_shooter/bhit_helmet-1.wav
+L 12/26/2026 - 00:07:22: [css_kill_feedback.smx] HS_AUDIO tick=88509 shooter=14 bot=15 weapon=ak47 source=death result=duplicate_skipped sample=-
+L 12/26/2026 - 00:07:34: [mirage_tactics.smx] END event=bomb_planted game_time=1339.60
+L 12/26/2026 - 00:08:02: [css_halftime.smx] Completed round 17, winner=2 reason=8
+L 12/26/2026 - 00:08:02: [css_halftime.smx] WINS T=12 CT=5 engineT=12 engineCT=5 halfRounds=12
+L 12/26/2026 - 00:08:02: [mirage_tactics.smx] END event=round_end game_time=1367.30
+L 12/26/2026 - 00:08:07: [mirage_tactics.smx] ROUND_START game_time=1372.31
+L 12/26/2026 - 00:08:34: [local_bot_head.smx] AIM press client=2WOO9(1)
+L 12/26/2026 - 00:08:35: [local_bot_head.smx] AIM press client=2WOO9(1)
+L 12/26/2026 - 00:08:54: [mirage_tactics.smx] END event=bomb_planted game_time=1419.35
+L 12/26/2026 - 00:09:22: [css_kill_feedback.smx] HS_AUDIO tick=96491 shooter=14 bot=16 weapon=ak47 source=hurt result=sent sample=hs11_shooter/bhit_helmet-1.wav
+L 12/26/2026 - 00:09:22: [css_kill_feedback.smx] HS_AUDIO tick=96491 shooter=14 bot=16 weapon=ak47 source=death result=duplicate_skipped sample=-
+L 12/26/2026 - 00:09:31: [css_halftime.smx] Completed round 18, winner=2 reason=8
+L 12/26/2026 - 00:09:31: [css_halftime.smx] WINS T=13 CT=5 engineT=13 engineCT=5 halfRounds=12
+L 12/26/2026 - 00:09:31: [mirage_tactics.smx] END event=round_end game_time=1456.06
+L 12/26/2026 - 00:09:31: [css_halftime.smx] RATING_FINAL T=13 CT=5 report=addons\sourcemod\logs\local-rating-20261226-000931.csv
+L 12/26/2026 - 00:09:33: [css_halftime.smx] RATING_RETURN_MENU
+L 12/26/2026 - 00:09:38: Log file closed.
+L 12/26/2026 - 04:17:07: SourceMod log file session started (file "d:\steam\steamapps\common\counter-strike source\cstrike\addons\sourcemod\logs\L20261226.log") (Version "1.12.0.7255")
+L 12/26/2026 - 04:17:07: [css_kill_feedback.smx] NiKo headshot plugin loaded; local LAN profile only.
+L 12/26/2026 - 04:17:14: [css_kill_feedback.smx] Headshot particle registered: particle=7 dispatch=0
+L 12/26/2026 - 04:17:14: [mirage_tactics.smx] ROUND_START game_time=1.00
+L 12/26/2026 - 04:17:22: [mirage_tactics.smx] END event=round_end game_time=6.61
+L 12/26/2026 - 04:17:25: [mirage_tactics.smx] ROUND_START game_time=9.61
+L 12/26/2026 - 04:17:57: [css_halftime.smx] Completed round 1, winner=3 reason=7
+L 12/26/2026 - 04:17:57: [css_halftime.smx] WINS T=0 CT=1 engineT=0 engineCT=1 halfRounds=12
+L 12/26/2026 - 04:17:57: [mirage_tactics.smx] END event=round_end game_time=41.00
+L 12/26/2026 - 04:18:02: [mirage_tactics.smx] ROUND_START game_time=46.02
+L 12/26/2026 - 04:18:23: [local_bot_head.smx] AWP request tick=4484 history=7 target=10
+L 12/26/2026 - 04:18:25: [local_bot_head.smx] AWP request tick=4603 history=0 target=9
+L 12/26/2026 - 04:18:50: [css_halftime.smx] Completed round 2, winner=3 reason=7
+L 12/26/2026 - 04:18:50: [css_halftime.smx] WINS T=0 CT=2 engineT=0 engineCT=2 halfRounds=12
+L 12/26/2026 - 04:18:50: [mirage_tactics.smx] END event=round_end game_time=94.60
+L 12/26/2026 - 04:18:55: [mirage_tactics.smx] ROUND_START game_time=99.61
+L 12/26/2026 - 04:19:38: [css_kill_feedback.smx] HS_AUDIO tick=9503 shooter=2 bot=10 weapon=awp source=hurt result=sent sample=hs11_shooter/bhit_helmet-1.wav
+L 12/26/2026 - 04:19:38: [css_kill_feedback.smx] HS_AUDIO tick=9503 shooter=2 bot=10 weapon=awp source=death result=duplicate_skipped sample=-
+L 12/26/2026 - 04:19:39: [mirage_tactics.smx] END event=bomb_planted game_time=143.84
+L 12/26/2026 - 04:20:03: [css_halftime.smx] Completed round 3, winner=3 reason=6
+L 12/26/2026 - 04:20:03: [css_halftime.smx] WINS T=0 CT=3 engineT=0 engineCT=3 halfRounds=12
+L 12/26/2026 - 04:20:03: [mirage_tactics.smx] END event=round_end game_time=166.99
+L 12/26/2026 - 04:20:08: [mirage_tactics.smx] ROUND_START game_time=172.00
+L 12/26/2026 - 04:20:51: [mirage_tactics.smx] END event=bomb_planted game_time=215.32
+L 12/26/2026 - 04:21:15: [css_bot_control.smx] TAKEOVER human=2WOO9(1) bot=Zed(7) team=3 health=100 armor=100 money=16000 weapons=4
+L 12/26/2026 - 04:21:26: [css_bot_control.smx] RESTORE bot=Zed(7) team=3 frags=3 deaths=0 money=16000
+L 12/26/2026 - 04:21:26: [css_halftime.smx] Completed round 4, winner=3 reason=6
+L 12/26/2026 - 04:21:26: [css_halftime.smx] WINS T=0 CT=4 engineT=0 engineCT=4 halfRounds=12
+L 12/26/2026 - 04:21:26: [mirage_tactics.smx] END event=round_end game_time=249.98
+L 12/26/2026 - 04:21:31: [mirage_tactics.smx] ROUND_START game_time=255.00
+L 12/26/2026 - 04:22:16: [css_halftime.smx] Completed round 5, winner=3 reason=7
+L 12/26/2026 - 04:22:16: [css_halftime.smx] WINS T=0 CT=5 engineT=0 engineCT=5 halfRounds=12
+L 12/26/2026 - 04:22:16: [mirage_tactics.smx] END event=round_end game_time=300.44
+L 12/26/2026 - 04:22:21: [mirage_tactics.smx] ROUND_START game_time=305.45
+L 12/26/2026 - 04:22:54: [css_kill_feedback.smx] HS_AUDIO tick=22533 shooter=2 bot=10 weapon=m4a1 source=hurt result=sent sample=hs11_shooter/bhit_helmet-1.wav
+L 12/26/2026 - 04:22:54: [css_kill_feedback.smx] HS_AUDIO tick=22571 shooter=2 bot=10 weapon=m4a1 source=hurt result=sent sample=hs11_shooter/bhit_helmet-1.wav
+L 12/26/2026 - 04:22:54: [css_kill_feedback.smx] HS_AUDIO tick=22571 shooter=2 bot=10 weapon=m4a1 source=death result=duplicate_skipped sample=-
+L 12/26/2026 - 04:23:10: [css_halftime.smx] Completed round 6, winner=3 reason=7
+L 12/26/2026 - 04:23:10: [css_halftime.smx] WINS T=0 CT=6 engineT=0 engineCT=6 halfRounds=12
+L 12/26/2026 - 04:23:10: [mirage_tactics.smx] END event=round_end game_time=353.98
+L 12/26/2026 - 04:23:15: [mirage_tactics.smx] ROUND_START game_time=358.99
+L 12/26/2026 - 04:23:47: [css_halftime.smx] Completed round 7, winner=2 reason=8
+L 12/26/2026 - 04:23:47: [css_halftime.smx] WINS T=1 CT=6 engineT=1 engineCT=6 halfRounds=12
+L 12/26/2026 - 04:23:47: [mirage_tactics.smx] END event=round_end game_time=391.69
+L 12/26/2026 - 04:23:52: [mirage_tactics.smx] ROUND_START game_time=396.70
+L 12/26/2026 - 04:24:37: [css_kill_feedback.smx] HS_AUDIO tick=29424 shooter=2 bot=3 weapon=m4a1 source=hurt result=sent sample=hs11_shooter/bhit_helmet-1.wav
+L 12/26/2026 - 04:24:37: [css_kill_feedback.smx] HS_AUDIO tick=29430 shooter=2 bot=3 weapon=m4a1 source=hurt result=sent sample=hs11_shooter/bhit_helmet-1.wav
+L 12/26/2026 - 04:24:37: [css_kill_feedback.smx] HS_AUDIO tick=29430 shooter=2 bot=3 weapon=m4a1 source=death result=duplicate_skipped sample=-
+L 12/26/2026 - 04:24:38: [css_halftime.smx] Completed round 8, winner=2 reason=8
+L 12/26/2026 - 04:24:38: [css_halftime.smx] WINS T=2 CT=6 engineT=2 engineCT=6 halfRounds=12
+L 12/26/2026 - 04:24:38: [mirage_tactics.smx] END event=round_end game_time=442.44
+L 12/26/2026 - 04:24:43: [mirage_tactics.smx] ROUND_START game_time=447.44
+L 12/26/2026 - 04:25:29: [css_kill_feedback.smx] HS_AUDIO tick=32864 shooter=2 bot=9 weapon=m4a1 source=hurt result=sent sample=hs11_shooter/bhit_helmet-1.wav
+L 12/26/2026 - 04:25:29: [css_kill_feedback.smx] HS_AUDIO tick=32864 shooter=2 bot=9 weapon=m4a1 source=death result=duplicate_skipped sample=-
+L 12/26/2026 - 04:25:32: [css_halftime.smx] Completed round 9, winner=3 reason=7
+L 12/26/2026 - 04:25:32: [css_halftime.smx] WINS T=2 CT=7 engineT=2 engineCT=7 halfRounds=12
+L 12/26/2026 - 04:25:32: [mirage_tactics.smx] END event=round_end game_time=496.51
+L 12/26/2026 - 04:25:37: [mirage_tactics.smx] ROUND_START game_time=501.52
+L 12/26/2026 - 04:26:14: [css_kill_feedback.smx] HS_AUDIO tick=35872 shooter=2 bot=9 weapon=ak47 source=hurt result=sent sample=hs11_shooter/bhit_helmet-1.wav
+L 12/26/2026 - 04:26:14: [css_kill_feedback.smx] HS_AUDIO tick=35872 shooter=2 bot=9 weapon=ak47 source=death result=duplicate_skipped sample=-
+L 12/26/2026 - 04:26:15: [mirage_tactics.smx] END event=bomb_planted game_time=539.44
+L 12/26/2026 - 04:26:34: [css_bot_control.smx] TAKEOVER human=2WOO9(1) bot=Gunner(6) team=3 health=100 armor=100 money=12600 weapons=3
+L 12/26/2026 - 04:26:42: [css_kill_feedback.smx] HS_AUDIO tick=37735 shooter=2 bot=6 weapon=m4a1 source=hurt result=sent sample=hs11_shooter/bhit_helmet-1.wav
+L 12/26/2026 - 04:26:42: [css_kill_feedback.smx] HS_AUDIO tick=37735 shooter=2 bot=6 weapon=m4a1 source=death result=duplicate_skipped sample=-
+L 12/26/2026 - 04:26:51: [css_bot_control.smx] RESTORE bot=Gunner(6) team=3 frags=9 deaths=3 money=12600
+L 12/26/2026 - 04:26:51: [css_halftime.smx] Completed round 10, winner=3 reason=6
+L 12/26/2026 - 04:26:51: [css_halftime.smx] WINS T=2 CT=8 engineT=2 engineCT=8 halfRounds=12
+L 12/26/2026 - 04:26:51: [mirage_tactics.smx] END event=round_end game_time=574.83
+L 12/26/2026 - 04:26:56: [mirage_tactics.smx] ROUND_START game_time=579.83
+L 12/26/2026 - 04:27:39: [css_kill_feedback.smx] HS_AUDIO tick=41570 shooter=2 bot=4 weapon=m4a1 source=hurt result=sent sample=hs11_shooter/bhit_helmet-1.wav
+L 12/26/2026 - 04:27:39: [css_kill_feedback.smx] HS_AUDIO tick=41570 shooter=2 bot=4 weapon=m4a1 source=death result=duplicate_skipped sample=-
+L 12/26/2026 - 04:27:43: [css_kill_feedback.smx] HS_AUDIO tick=41834 shooter=2 bot=9 weapon=m4a1 source=hurt result=sent sample=hs11_shooter/bhit_helmet-1.wav
+L 12/26/2026 - 04:27:43: [css_kill_feedback.smx] HS_AUDIO tick=41834 shooter=2 bot=9 weapon=m4a1 source=death result=duplicate_skipped sample=-
+L 12/26/2026 - 04:27:47: [css_kill_feedback.smx] HS_AUDIO tick=42095 shooter=2 bot=6 weapon=m4a1 source=hurt result=sent sample=hs11_shooter/headshot2.wav
+L 12/26/2026 - 04:27:47: [css_halftime.smx] Completed round 11, winner=3 reason=7
+L 12/26/2026 - 04:27:47: [css_halftime.smx] WINS T=2 CT=9 engineT=2 engineCT=9 halfRounds=12
+L 12/26/2026 - 04:27:47: [mirage_tactics.smx] END event=round_end game_time=631.48
+L 12/26/2026 - 04:27:47: [css_kill_feedback.smx] HS_AUDIO tick=42095 shooter=2 bot=6 weapon=m4a1 source=death result=duplicate_skipped sample=-
+L 12/26/2026 - 04:27:52: [mirage_tactics.smx] ROUND_START game_time=636.49
+L 12/26/2026 - 04:28:32: [mirage_tactics.smx] END event=bomb_planted game_time=676.06
+L 12/26/2026 - 04:29:17: [css_halftime.smx] Completed round 12, winner=2 reason=0
+L 12/26/2026 - 04:29:17: [css_halftime.smx] WINS T=3 CT=9 engineT=3 engineCT=9 halfRounds=12
+L 12/26/2026 - 04:29:17: [mirage_tactics.smx] END event=round_end game_time=721.16
+L 12/26/2026 - 04:29:17: [css_halftime.smx] HALFTIME snapshot T=3 CT=9 rounds=12
+L 12/26/2026 - 04:29:18: [css_kill_feedback.smx] HS_AUDIO tick=48180 shooter=2 bot=10 weapon=m4a1 source=hurt result=sent sample=hs11_shooter/bhit_helmet-1.wav
+L 12/26/2026 - 04:29:18: [css_kill_feedback.smx] HS_AUDIO tick=48180 shooter=2 bot=10 weapon=m4a1 source=death result=duplicate_skipped sample=-
+L 12/26/2026 - 04:29:19: [css_halftime.smx] RESTORE_ENGINE T=9 CT=3
+L 12/26/2026 - 04:29:19: [css_halftime.smx] RESTORE T=9 CT=3
+L 12/26/2026 - 04:29:19: [mirage_tactics.smx] ROUND_START game_time=723.55
+L 12/26/2026 - 04:29:19: [css_halftime.smx] RESTORE_ENGINE T=9 CT=3
+L 12/26/2026 - 04:29:19: [css_halftime.smx] RESTORE T=9 CT=3
+L 12/26/2026 - 04:29:31: [css_halftime.smx] RESTORE_ENGINE T=9 CT=3
+L 12/26/2026 - 04:29:31: [css_halftime.smx] RESTORE T=9 CT=3
+L 12/26/2026 - 04:29:40: [local_bot_head.smx] AIM press client=2WOO9(1)
+L 12/26/2026 - 04:30:06: [css_halftime.smx] Completed round 13, winner=3 reason=7
+L 12/26/2026 - 04:30:06: [css_halftime.smx] WINS T=9 CT=4 engineT=9 engineCT=4 halfRounds=12
+L 12/26/2026 - 04:30:06: [mirage_tactics.smx] END event=round_end game_time=770.76
+L 12/26/2026 - 04:30:11: [mirage_tactics.smx] ROUND_START game_time=775.76
+L 12/26/2026 - 04:30:42: [css_bot_control.smx] TAKEOVER human=2WOO9(1) bot=Arnold(10) team=2 health=100 armor=100 money=9600 weapons=3
+L 12/26/2026 - 04:30:47: [css_kill_feedback.smx] HS_AUDIO tick=54087 shooter=2 bot=6 weapon=ak47 source=hurt result=sent sample=hs11_shooter/bhit_helmet-1.wav
+L 12/26/2026 - 04:30:47: [css_kill_feedback.smx] HS_AUDIO tick=54087 shooter=2 bot=6 weapon=ak47 source=death result=duplicate_skipped sample=-
+L 12/26/2026 - 04:30:48: [local_bot_head.smx] AIM press client=2WOO9(1)
+L 12/26/2026 - 04:30:48: [local_bot_head.smx] AIM lock attacker=2WOO9(1) victim=Rock(8) bot=1
+L 12/26/2026 - 04:30:49: [local_bot_head.smx] AIM lock attacker=2WOO9(1) victim=Rock(8) bot=1
+L 12/26/2026 - 04:30:49: [local_bot_head.smx] AIM lock attacker=2WOO9(1) victim=Rock(8) bot=1
+L 12/26/2026 - 04:30:49: [css_kill_feedback.smx] HS_AUDIO tick=54203 shooter=2 bot=9 weapon=ak47 source=hurt result=sent sample=hs11_shooter/bhit_helmet-1.wav
+L 12/26/2026 - 04:30:49: [css_kill_feedback.smx] HS_AUDIO tick=54203 shooter=2 bot=9 weapon=ak47 source=death result=duplicate_skipped sample=-
+L 12/26/2026 - 04:31:02: [css_bot_control.smx] DENY human=2WOO9(1) phrase=BotControl_Used
+L 12/26/2026 - 04:31:02: [css_bot_control.smx] DENY human=2WOO9(1) phrase=BotControl_Used
+L 12/26/2026 - 04:31:02: [css_bot_control.smx] DENY human=2WOO9(1) phrase=BotControl_Used
+L 12/26/2026 - 04:31:02: [css_bot_control.smx] DENY human=2WOO9(1) phrase=BotControl_Used
+L 12/26/2026 - 04:31:02: [css_bot_control.smx] DENY human=2WOO9(1) phrase=BotControl_Used
+L 12/26/2026 - 04:31:03: [css_bot_control.smx] DENY human=2WOO9(1) phrase=BotControl_Used
+L 12/26/2026 - 04:31:03: [css_bot_control.smx] DENY human=2WOO9(1) phrase=BotControl_Used
+L 12/26/2026 - 04:31:03: [css_bot_control.smx] DENY human=2WOO9(1) phrase=BotControl_Used
+L 12/26/2026 - 04:31:03: [css_bot_control.smx] DENY human=2WOO9(1) phrase=BotControl_Used
+L 12/26/2026 - 04:31:03: [css_bot_control.smx] DENY human=2WOO9(1) phrase=BotControl_Used
+L 12/26/2026 - 04:31:03: [css_bot_control.smx] DENY human=2WOO9(1) phrase=BotControl_Used
+L 12/26/2026 - 04:31:04: [css_bot_control.smx] DENY human=2WOO9(1) phrase=BotControl_Used
+L 12/26/2026 - 04:31:04: [css_bot_control.smx] DENY human=2WOO9(1) phrase=BotControl_Used
+L 12/26/2026 - 04:31:04: [css_bot_control.smx] DENY human=2WOO9(1) phrase=BotControl_Used
+L 12/26/2026 - 04:31:05: [css_bot_control.smx] DENY human=2WOO9(1) phrase=BotControl_Used
+L 12/26/2026 - 04:31:06: [css_bot_control.smx] DENY human=2WOO9(1) phrase=BotControl_Used
+L 12/26/2026 - 04:31:06: [css_bot_control.smx] DENY human=2WOO9(1) phrase=BotControl_Used
+L 12/26/2026 - 04:31:06: [css_bot_control.smx] DENY human=2WOO9(1) phrase=BotControl_Used
+L 12/26/2026 - 04:31:06: [css_bot_control.smx] DENY human=2WOO9(1) phrase=BotControl_Used
+L 12/26/2026 - 04:31:07: [css_bot_control.smx] DENY human=2WOO9(1) phrase=BotControl_Used
+L 12/26/2026 - 04:31:07: [css_bot_control.smx] DENY human=2WOO9(1) phrase=BotControl_Used
+L 12/26/2026 - 04:31:44: [mirage_tactics.smx] END event=bomb_planted game_time=868.09
+L 12/26/2026 - 04:32:09: [css_bot_control.smx] RESTORE bot=Arnold(10) team=2 frags=7 deaths=7 money=9600
+L 12/26/2026 - 04:32:09: [css_halftime.smx] Completed round 14, winner=3 reason=6
+L 12/26/2026 - 04:32:09: [css_halftime.smx] WINS T=9 CT=5 engineT=9 engineCT=5 halfRounds=12
+L 12/26/2026 - 04:32:09: [mirage_tactics.smx] END event=round_end game_time=893.03
+L 12/26/2026 - 04:32:14: [mirage_tactics.smx] ROUND_START game_time=898.04
+L 12/26/2026 - 04:32:38: [css_kill_feedback.smx] HS_AUDIO tick=61468 shooter=2 bot=6 weapon=ak47 source=hurt result=sent sample=hs11_shooter/bhit_helmet-1.wav
+L 12/26/2026 - 04:32:38: [css_kill_feedback.smx] HS_AUDIO tick=61468 shooter=2 bot=6 weapon=ak47 source=death result=duplicate_skipped sample=-
+L 12/26/2026 - 04:32:43: [css_kill_feedback.smx] HS_AUDIO tick=61805 shooter=2 bot=9 weapon=ak47 source=hurt result=sent sample=hs11_shooter/bhit_helmet-1.wav
+L 12/26/2026 - 04:32:43: [css_kill_feedback.smx] HS_AUDIO tick=61805 shooter=2 bot=9 weapon=ak47 source=death result=duplicate_skipped sample=-
+L 12/26/2026 - 04:32:48: [css_kill_feedback.smx] HS_AUDIO tick=62183 shooter=2 bot=4 weapon=ak47 source=hurt result=sent sample=hs11_shooter/bhit_helmet-1.wav
+L 12/26/2026 - 04:32:48: [css_kill_feedback.smx] HS_AUDIO tick=62183 shooter=2 bot=4 weapon=ak47 source=death result=duplicate_skipped sample=-
+L 12/26/2026 - 04:32:49: [css_kill_feedback.smx] HS_AUDIO tick=62210 shooter=2 bot=3 weapon=ak47 source=hurt result=sent sample=hs11_shooter/bhit_helmet-1.wav
+L 12/26/2026 - 04:32:49: [css_kill_feedback.smx] HS_AUDIO tick=62210 shooter=2 bot=3 weapon=ak47 source=death result=duplicate_skipped sample=-
+L 12/26/2026 - 04:32:49: [css_halftime.smx] Completed round 15, winner=2 reason=8
+L 12/26/2026 - 04:32:49: [css_halftime.smx] WINS T=10 CT=5 engineT=10 engineCT=5 halfRounds=12
+L 12/26/2026 - 04:32:50: [mirage_tactics.smx] END event=round_end game_time=933.86
+L 12/26/2026 - 04:32:52: [mirage_tactics.smx] END event=bomb_planted game_time=936.71
+L 12/26/2026 - 04:32:55: [mirage_tactics.smx] ROUND_START game_time=938.88
+L 12/26/2026 - 04:33:18: [css_kill_feedback.smx] HS_AUDIO tick=64151 shooter=2 bot=4 weapon=ak47 source=hurt result=sent sample=hs11_shooter/bhit_helmet-1.wav
+L 12/26/2026 - 04:33:18: [css_kill_feedback.smx] HS_AUDIO tick=64151 shooter=2 bot=4 weapon=ak47 source=death result=duplicate_skipped sample=-
+L 12/26/2026 - 04:33:19: [css_kill_feedback.smx] HS_AUDIO tick=64192 shooter=2 bot=6 weapon=ak47 source=hurt result=sent sample=hs11_shooter/bhit_helmet-1.wav
+L 12/26/2026 - 04:33:19: [css_kill_feedback.smx] HS_AUDIO tick=64192 shooter=2 bot=6 weapon=ak47 source=death result=duplicate_skipped sample=-
+L 12/26/2026 - 04:33:34: [mirage_tactics.smx] END event=bomb_planted game_time=978.05
+L 12/26/2026 - 04:33:59: [css_kill_feedback.smx] HS_AUDIO tick=66863 shooter=2 bot=10 weapon=ak47 source=hurt result=sent sample=hs11_shooter/bhit_helmet-1.wav
+L 12/26/2026 - 04:33:59: [css_kill_feedback.smx] HS_AUDIO tick=66863 shooter=2 bot=10 weapon=ak47 source=death result=duplicate_skipped sample=-
+L 12/26/2026 - 04:34:03: [css_bot_control.smx] TAKEOVER human=2WOO9(1) bot=Zed(7) team=2 health=32 armor=87 money=4700 weapons=3
+L 12/26/2026 - 04:34:06: [css_bot_control.smx] RESTORE bot=Zed(7) team=2 frags=9 deaths=7 money=4700
+L 12/26/2026 - 04:34:06: [css_halftime.smx] Completed round 16, winner=2 reason=8
+L 12/26/2026 - 04:34:06: [css_halftime.smx] WINS T=11 CT=5 engineT=11 engineCT=5 halfRounds=12
+L 12/26/2026 - 04:34:06: [mirage_tactics.smx] END event=round_end game_time=1010.44
+L 12/26/2026 - 04:34:11: [mirage_tactics.smx] ROUND_START game_time=1015.45
+L 12/26/2026 - 04:34:39: [css_kill_feedback.smx] HS_AUDIO tick=69537 shooter=2 bot=6 weapon=ak47 source=hurt result=sent sample=hs11_shooter/bhit_helmet-1.wav
+L 12/26/2026 - 04:34:39: [css_kill_feedback.smx] HS_AUDIO tick=69537 shooter=2 bot=6 weapon=ak47 source=death result=duplicate_skipped sample=-
+L 12/26/2026 - 04:34:46: [css_bot_control.smx] TAKEOVER human=2WOO9(1) bot=Gunner(6) team=2 health=100 armor=100 money=11100 weapons=3
+L 12/26/2026 - 04:35:06: [css_kill_feedback.smx] HS_AUDIO tick=71345 shooter=2 bot=10 weapon=ak47 source=hurt result=sent sample=hs11_shooter/bhit_helmet-1.wav
+L 12/26/2026 - 04:35:06: [css_kill_feedback.smx] HS_AUDIO tick=71345 shooter=2 bot=10 weapon=ak47 source=death result=duplicate_skipped sample=-
+L 12/26/2026 - 04:35:31: [css_bot_control.smx] RESTORE bot=Gunner(6) team=2 frags=12 deaths=8 money=11100
+L 12/26/2026 - 04:35:31: [css_halftime.smx] Completed round 17, winner=3 reason=7
+L 12/26/2026 - 04:35:31: [css_halftime.smx] WINS T=11 CT=6 engineT=11 engineCT=6 halfRounds=12
+L 12/26/2026 - 04:35:31: [mirage_tactics.smx] END event=round_end game_time=1094.91
+L 12/26/2026 - 04:35:38: [mirage_tactics.smx] ROUND_START game_time=1100.95
+L 12/26/2026 - 04:36:07: [css_kill_feedback.smx] HS_AUDIO tick=75230 shooter=2 bot=3 weapon=ak47 source=hurt result=sent sample=hs11_shooter/bhit_helmet-1.wav
+L 12/26/2026 - 04:36:07: [css_kill_feedback.smx] HS_AUDIO tick=75230 shooter=2 bot=3 weapon=ak47 source=death result=duplicate_skipped sample=-
+L 12/26/2026 - 04:36:14: [css_bot_control.smx] TAKEOVER human=2WOO9(1) bot=Arnold(10) team=2 health=100 armor=100 money=8250 weapons=4
+L 12/26/2026 - 04:36:30: [mirage_tactics.smx] END event=bomb_planted game_time=1152.41
+L 12/26/2026 - 04:36:54: [css_bot_control.smx] RESTORE bot=Arnold(10) team=2 frags=7 deaths=9 money=8250
+L 12/26/2026 - 04:36:54: [css_halftime.smx] Completed round 18, winner=2 reason=8
+L 12/26/2026 - 04:36:54: [css_halftime.smx] WINS T=12 CT=6 engineT=12 engineCT=6 halfRounds=12
+L 12/26/2026 - 04:36:54: [mirage_tactics.smx] END event=round_end game_time=1175.83
+L 12/26/2026 - 04:36:59: [mirage_tactics.smx] ROUND_START game_time=1180.84
+L 12/26/2026 - 04:37:35: [css_kill_feedback.smx] HS_AUDIO tick=81105 shooter=2 bot=9 weapon=ak47 source=hurt result=sent sample=hs11_shooter/bhit_helmet-1.wav
+L 12/26/2026 - 04:37:35: [css_kill_feedback.smx] HS_AUDIO tick=81105 shooter=2 bot=9 weapon=ak47 source=death result=duplicate_skipped sample=-
+L 12/26/2026 - 04:37:42: [css_bot_control.smx] TAKEOVER human=2WOO9(1) bot=Gunner(6) team=2 health=100 armor=98 money=12950 weapons=3
+L 12/26/2026 - 04:38:31: [css_bot_control.smx] RESTORE bot=Gunner(6) team=2 frags=14 deaths=8 money=12950
+L 12/26/2026 - 04:38:31: [css_halftime.smx] Completed round 19, winner=3 reason=7
+L 12/26/2026 - 04:38:31: [css_halftime.smx] WINS T=12 CT=7 engineT=12 engineCT=7 halfRounds=12
+L 12/26/2026 - 04:38:31: [mirage_tactics.smx] END event=round_end game_time=1273.18
+L 12/26/2026 - 04:38:36: [mirage_tactics.smx] ROUND_START game_time=1278.19
+L 12/26/2026 - 04:38:59: [css_kill_feedback.smx] HS_AUDIO tick=86710 shooter=2 bot=6 weapon=ak47 source=hurt result=sent sample=hs11_shooter/bhit_helmet-1.wav
+L 12/26/2026 - 04:38:59: [css_kill_feedback.smx] HS_AUDIO tick=86710 shooter=2 bot=6 weapon=ak47 source=death result=duplicate_skipped sample=-
+L 12/26/2026 - 04:39:24: [mirage_tactics.smx] END event=bomb_planted game_time=1325.48
+L 12/26/2026 - 04:39:34: [css_kill_feedback.smx] HS_AUDIO tick=89091 shooter=2 bot=9 weapon=ak47 source=hurt result=sent sample=hs11_shooter/bhit_helmet-1.wav
+L 12/26/2026 - 04:39:34: [css_kill_feedback.smx] HS_AUDIO tick=89091 shooter=2 bot=9 weapon=ak47 source=death result=duplicate_skipped sample=-
+L 12/26/2026 - 04:39:43: [css_kill_feedback.smx] HS_AUDIO tick=89650 shooter=2 bot=4 weapon=ak47 source=hurt result=sent sample=hs11_shooter/headshot1.wav
+L 12/26/2026 - 04:39:43: [css_halftime.smx] Completed round 20, winner=2 reason=8
+L 12/26/2026 - 04:39:43: [css_halftime.smx] WINS T=13 CT=7 engineT=13 engineCT=7 halfRounds=12
+L 12/26/2026 - 04:39:43: [mirage_tactics.smx] END event=round_end game_time=1344.80
+L 12/26/2026 - 04:39:43: [css_kill_feedback.smx] HS_AUDIO tick=89650 shooter=2 bot=4 weapon=ak47 source=death result=duplicate_skipped sample=-
+L 12/26/2026 - 04:39:43: [css_halftime.smx] RATING_FINAL T=13 CT=7 report=addons\sourcemod\logs\local-rating-20261226-043943.csv
+L 12/26/2026 - 04:39:45: [css_halftime.smx] RATING_RETURN_MENU
+L 12/26/2026 - 04:40:12: Log file closed.
+L 12/26/2026 - 17:00:59: SourceMod log file session started (file "d:\steam\steamapps\common\counter-strike source\cstrike\addons\sourcemod\logs\L20261226.log") (Version "1.12.0.7255")
+L 12/26/2026 - 17:00:59: [css_kill_feedback.smx] NiKo headshot plugin loaded; local LAN profile only.
+L 12/26/2026 - 17:01:06: [css_kill_feedback.smx] Headshot particle registered: particle=7 dispatch=0
+L 12/26/2026 - 17:01:07: [mirage_tactics.smx] ROUND_START game_time=1.00
+L 12/26/2026 - 17:01:14: [mirage_tactics.smx] END event=round_end game_time=6.08
+L 12/26/2026 - 17:01:17: [mirage_tactics.smx] ROUND_START game_time=9.09
+L 12/26/2026 - 17:01:41: [local_bot_head.smx] AUTO trigger attacker=2WOO9(1) victim=Quade(4) bot=1 weapon=weapon_m4a1 scoped=0 fov=0 def=90
+L 12/26/2026 - 17:01:41: [local_bot_head.smx] AUTO fire attacker=2WOO9(1) victim=Quade(4) weapon=weapon_m4a1
+L 12/26/2026 - 17:01:41: [css_kill_feedback.smx] HS_AUDIO tick=2140 shooter=2 bot=5 weapon=m4a1 source=hurt result=sent sample=hs11_shooter/bhit_helmet-1.wav
+L 12/26/2026 - 17:01:41: [css_kill_feedback.smx] HS_AUDIO tick=2146 shooter=2 bot=5 weapon=m4a1 source=hurt result=sent sample=hs11_shooter/bhit_helmet-1.wav
+L 12/26/2026 - 17:01:41: [css_kill_feedback.smx] HS_AUDIO tick=2146 shooter=2 bot=5 weapon=m4a1 source=death result=duplicate_skipped sample=-
+L 12/26/2026 - 17:01:49: [local_bot_head.smx] AUTO trigger attacker=2WOO9(1) victim=Wolf(2) bot=1 weapon=weapon_m4a1 scoped=0 fov=0 def=90
+L 12/26/2026 - 17:01:49: [local_bot_head.smx] AUTO fire attacker=2WOO9(1) victim=Wolf(2) weapon=weapon_m4a1
+L 12/26/2026 - 17:01:50: [css_kill_feedback.smx] HS_AUDIO tick=2762 shooter=2 bot=3 weapon=m4a1 source=hurt result=sent sample=hs11_shooter/bhit_helmet-1.wav
+L 12/26/2026 - 17:01:50: [css_kill_feedback.smx] HS_AUDIO tick=2762 shooter=2 bot=3 weapon=m4a1 source=death result=duplicate_skipped sample=-
+L 12/26/2026 - 17:02:00: [local_bot_head.smx] AUTO trigger attacker=2WOO9(1) victim=Steel(7) bot=1 weapon=weapon_m4a1 scoped=0 fov=0 def=90
+L 12/26/2026 - 17:02:00: [local_bot_head.smx] AUTO fire attacker=2WOO9(1) victim=Steel(7) weapon=weapon_m4a1
+L 12/26/2026 - 17:02:04: [local_bot_head.smx] AUTO trigger attacker=2WOO9(1) victim=Quintin(10) bot=1 weapon=weapon_m4a1 scoped=0 fov=0 def=90
+L 12/26/2026 - 17:02:04: [local_bot_head.smx] AUTO fire attacker=2WOO9(1) victim=Quintin(10) weapon=weapon_m4a1
+L 12/26/2026 - 17:02:10: [mirage_tactics.smx] END event=bomb_planted game_time=61.25
+L 12/26/2026 - 17:02:18: [css_halftime.smx] Completed round 1, winner=2 reason=8
+L 12/26/2026 - 17:02:18: [css_halftime.smx] WINS T=1 CT=0 engineT=1 engineCT=0 halfRounds=12
+L 12/26/2026 - 17:02:18: [mirage_tactics.smx] END event=round_end game_time=69.25
+L 12/26/2026 - 17:02:25: [mirage_tactics.smx] ROUND_START game_time=76.37
+L 12/26/2026 - 17:02:50: [css_kill_feedback.smx] HS_AUDIO tick=6729 shooter=2 bot=3 weapon=m4a1 source=hurt result=sent sample=hs11_shooter/bhit_helmet-1.wav
+L 12/26/2026 - 17:02:50: [css_kill_feedback.smx] HS_AUDIO tick=6754 shooter=2 bot=3 weapon=m4a1 source=hurt result=sent sample=hs11_shooter/bhit_helmet-1.wav
+L 12/26/2026 - 17:02:50: [css_kill_feedback.smx] HS_AUDIO tick=6754 shooter=2 bot=3 weapon=m4a1 source=death result=duplicate_skipped sample=-
+L 12/26/2026 - 17:03:00: [css_kill_feedback.smx] HS_AUDIO tick=7449 shooter=2 bot=5 weapon=m4a1 source=hurt result=sent sample=hs11_shooter/bhit_helmet-1.wav
+L 12/26/2026 - 17:03:00: [css_kill_feedback.smx] HS_AUDIO tick=7449 shooter=2 bot=5 weapon=m4a1 source=death result=duplicate_skipped sample=-
+L 12/26/2026 - 17:03:01: [css_halftime.smx] Completed round 2, winner=3 reason=7
+L 12/26/2026 - 17:03:01: [css_halftime.smx] WINS T=1 CT=1 engineT=1 engineCT=1 halfRounds=12
+L 12/26/2026 - 17:03:01: [mirage_tactics.smx] END event=round_end game_time=112.43
+L 12/26/2026 - 17:03:06: [mirage_tactics.smx] ROUND_START game_time=117.62
+L 12/26/2026 - 17:03:43: [css_bot_control.smx] TAKEOVER human=2WOO9(1) bot=Shark(9) team=3 health=100 armor=100 money=10900 weapons=3
+L 12/26/2026 - 17:03:46: [mirage_tactics.smx] END event=bomb_planted game_time=157.78
+L 12/26/2026 - 17:04:01: [css_bot_control.smx] RESTORE bot=Shark(9) team=3 frags=1 deaths=1 money=10900
+L 12/26/2026 - 17:04:02: Log file closed.
+L 12/26/2026 - 17:11:16: SourceMod log file session started (file "d:\steam\steamapps\common\counter-strike source\cstrike\addons\sourcemod\logs\L20261226.log") (Version "1.12.0.7255")
+L 12/26/2026 - 17:11:16: [css_kill_feedback.smx] NiKo headshot plugin loaded; local LAN profile only.
+L 12/26/2026 - 17:11:24: [css_kill_feedback.smx] Headshot particle registered: particle=7 dispatch=0
+L 12/26/2026 - 17:11:24: [mirage_tactics.smx] ROUND_START game_time=1.00
+L 12/26/2026 - 17:13:00: [mirage_tactics.smx] END event=round_end game_time=94.21
+L 12/26/2026 - 17:13:03: [mirage_tactics.smx] ROUND_START game_time=97.21
+L 12/26/2026 - 17:13:11: [mirage_tactics.smx] ROUND_START game_time=105.52
+L 12/26/2026 - 17:13:25: [css_halftime.smx] Completed round 1, winner=3 reason=7
+L 12/26/2026 - 17:13:25: [css_halftime.smx] WINS T=0 CT=1 engineT=0 engineCT=1 halfRounds=12
+L 12/26/2026 - 17:13:25: [mirage_tactics.smx] END event=round_end game_time=119.39
+L 12/26/2026 - 17:13:31: [mirage_tactics.smx] ROUND_START game_time=125.69
+L 12/26/2026 - 17:13:41: [mirage_tactics.smx] ROUND_START game_time=135.67
+L 12/26/2026 - 17:14:13: [css_bot_control.smx] TAKEOVER human=2WOO9(1) bot=Gary(4) team=3 health=100 armor=0 money=800 weapons=2
+L 12/26/2026 - 17:15:07: [css_bot_control.smx] RESTORE bot=Gary(4) team=3 frags=0 deaths=0 money=800
+L 12/26/2026 - 17:15:07: [css_bot_control.smx] TAKEOVER human=2WOO9(1) bot=Irving(5) team=3 health=100 armor=0 money=800 weapons=2
+L 12/26/2026 - 17:15:32: [css_bot_control.smx] RESTORE bot=Irving(5) team=3 frags=0 deaths=0 money=800
+L 12/26/2026 - 17:15:32: [css_bot_control.smx] TAKEOVER human=2WOO9(1) bot=Matt(6) team=3 health=100 armor=0 money=800 weapons=2
+L 12/26/2026 - 17:15:52: [css_bot_control.smx] RESTORE bot=Matt(6) team=3 frags=0 deaths=0 money=800
+L 12/26/2026 - 17:15:52: [css_halftime.smx] Completed round 1, winner=2 reason=8
+L 12/26/2026 - 17:15:52: [css_halftime.smx] WINS T=1 CT=0 engineT=1 engineCT=0 halfRounds=12
+L 12/26/2026 - 17:15:52: [mirage_tactics.smx] END event=round_end game_time=266.38
+L 12/26/2026 - 17:15:57: [mirage_tactics.smx] ROUND_START game_time=271.39
